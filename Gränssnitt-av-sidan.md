@@ -12,12 +12,12 @@ På min sida där man lägger till regler så har jag även ett textfält som f�
 
 Stilen på texten kan variera lite, beroende på texten är ”normal” eller ”dense.” Om den är dense så krävs en mindre padding runtom, och om det är normal så krävs det lite mer padding. 
 
-
- 
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Enradig%20f%C3%A4lt.png)
 Detta är ett normalt textfält
 (Bildkälla: material.io)
 
- 
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Dense%20f%C3%A4lt.png)
+
 Detta är ett dense textfält
 (Bildkälla: material.io)
 
@@ -29,20 +29,29 @@ Dividers kan ses som en separator i form av en tunn linje med en genomskinlighet
 -	Divider som används med subheaders.
 
 Full-breed dividers används för att separera "distinct content sections" som t.ex listobjekt och/eller namn och mail. Detta är vad jag har valt att använda mig av på min alarmsida för att få en bättre struktur i rutan där man väljer sin favoritsignal.
- 
+
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Full-Breed%20divider.png)
+
 (Bildkälla material.io)
 
 Inset dividers separerar på saker som hör ihop som t.ex konversationer och kontakter. Bildexempel på detta finns nedan. 
- 
+
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Inset%20divider.png)
+
 (Bildkälla material.io)
 
 Dividers som används med subheaders placeras ovanför denna header för att ”förstärka kontaken mellan subheadern och innehållet nedanför. Bildexempel finns nedanför.
- 
+
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Subheader%20divider.png)
+
 (Bildkälla material.io)
 
 ### Knappar
 På min Phone Finder sida så har jag inte använt mig av särskilt många knappar, utan den enda sidan jag faktiskt har en knapp på är där man lägger till nya regler. Denna knapp följer sidans färgtema och har lite blågröna toner i sig. Sedan när man för muspekaren över den så ökar opacity i ramen och den blir mörkare. 
 
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Knapp.png)
+
+![](https://github.com/itggot-Romina-Asadi/phone_finder/blob/master/misc/Knapp%20hover.png)
   
 ### Lists
 https://material.io/guidelines/components/lists.html 
